@@ -138,15 +138,15 @@
 
   <h1>Predict Weather Bot <span style="font-weight:400;opacity:.6">v6.3</span></h1>
   <div class="hero">
-    <div class="hero-number loss">$-490.93</div>
-    <div class="hero-label">Total settled P&amp;L, 401 trade(s) settled, 42% win rate</div>
+    <div class="hero-number loss">$-500.18</div>
+    <div class="hero-label">Total settled P&amp;L, 403 trade(s) settled, 42% win rate</div>
   </div>
 
   <div class="conditions">
     <div><span class="label">Mode</span><span class="value">PAPER</span></div>
-    <div><span class="label">Deployed</span><span class="value">$32.85 / $50.00</span></div>
-    <div><span class="label">Open positions</span><span class="value">7</span></div>
-    <div><span class="label">Last updated</span><span class="value">2026-11-29 12:38 UTC</span></div>
+    <div><span class="label">Deployed</span><span class="value">$23.80 / $50.00</span></div>
+    <div><span class="label">Open positions</span><span class="value">5</span></div>
+    <div><span class="label">Last updated</span><span class="value">2026-11-29 20:55 UTC</span></div>
   </div>
 
   <section>
@@ -168,17 +168,17 @@
         </tr>
         <tr>
           <td>Chicago</td>
-          <td>84</td>
+          <td>85</td>
           <td>36</td>
-          <td>48</td>
-          <td class="loss">$-116.10</td>
+          <td>49</td>
+          <td class="loss">$-120.68</td>
         </tr>
         <tr>
           <td>Los Angeles</td>
-          <td>79</td>
+          <td>80</td>
           <td>33</td>
-          <td>46</td>
-          <td class="loss">$-124.80</td>
+          <td>47</td>
+          <td class="loss">$-129.47</td>
         </tr>
         <tr>
           <td>Miami</td>
@@ -198,7 +198,7 @@
   </section>
 
   <section>
-    <h2>Open positions (7)</h2>
+    <h2>Open positions (5)</h2>
     <p class="neutral" style="margin: 4px 0 12px">Market day = the date the contract is about. Opened/settled times are UTC.</p>
     <table>
       <tr><th>City</th><th>Market day</th><th>Contract</th><th>Side</th><th>Position</th><th>Model</th><th>Opened</th><th>Status</th></tr>
@@ -253,6 +253,14 @@
       <td class="neutral">Nov 28, 17:43 UTC</td>
       <td class="neutral">open</td>
     </tr>
+    </table>
+  </section>
+
+  <section>
+    <h2>Recent settled trades</h2>
+    <table>
+      <tr><th>City</th><th>Market day</th><th>Contract</th><th>Side</th><th>Position</th><th>Model</th><th>Opened</th><th>Outcome</th><th>Settled</th></tr>
+      
     <tr>
       <td>Los Angeles</td>
       <td>Nov 28</td>
@@ -261,7 +269,7 @@
       <td>7x @ 65&cent;</td>
       <td>16%</td>
       <td class="neutral">Nov 27, 18:14 UTC</td>
-      <td class="neutral">open</td>
+      <td class="loss">YES &middot; $-4.67</td><td class="neutral">Nov 29, 20:55 UTC</td>
     </tr>
     <tr>
       <td>Chicago</td>
@@ -271,16 +279,8 @@
       <td>6x @ 75&cent;</td>
       <td>6%</td>
       <td class="neutral">Nov 27, 18:14 UTC</td>
-      <td class="neutral">open</td>
+      <td class="loss">YES &middot; $-4.58</td><td class="neutral">Nov 29, 20:55 UTC</td>
     </tr>
-    </table>
-  </section>
-
-  <section>
-    <h2>Recent settled trades</h2>
-    <table>
-      <tr><th>City</th><th>Market day</th><th>Contract</th><th>Side</th><th>Position</th><th>Model</th><th>Opened</th><th>Outcome</th><th>Settled</th></tr>
-      
     <tr>
       <td>Miami</td>
       <td>Nov 28</td>
@@ -511,26 +511,6 @@
       <td class="neutral">Nov 22, 17:59 UTC</td>
       <td class="gain">NO &middot; $+7.84</td><td class="neutral">Nov 24, 21:33 UTC</td>
     </tr>
-    <tr>
-      <td>Austin</td>
-      <td>Nov 23</td>
-      <td>high 61-62°F</td>
-      <td>NO</td>
-      <td>9x @ 52&cent;</td>
-      <td>25%</td>
-      <td class="neutral">Nov 22, 17:59 UTC</td>
-      <td class="loss">YES &middot; $-4.84</td><td class="neutral">Nov 24, 21:33 UTC</td>
-    </tr>
-    <tr>
-      <td>Los Angeles</td>
-      <td>Nov 22</td>
-      <td>high 67-68°F</td>
-      <td>NO</td>
-      <td>16x @ 31&cent;</td>
-      <td>41%</td>
-      <td class="neutral">Nov 21, 22:52 UTC</td>
-      <td class="loss">YES &middot; $-5.20</td><td class="neutral">Nov 24, 01:48 UTC</td>
-    </tr>
     </table>
   </section>
 
@@ -652,10 +632,10 @@
     <h2>Model self-audit (Brier score)</h2>
     
         <div class="brier-grid">
-          <div><span class="label">Trades audited</span><span class="value">70</span></div>
-          <div><span class="label">Model Brier score</span><span class="value">0.2863</span></div>
-          <div><span class="label">Market price Brier</span><span class="value">0.1946</span></div>
-          <div><span class="label">Base rate Brier score</span><span class="value">0.2492</span></div>
+          <div><span class="label">Trades audited</span><span class="value">72</span></div>
+          <div><span class="label">Model Brier score</span><span class="value">0.3006</span></div>
+          <div><span class="label">Market price Brier</span><span class="value">0.2029</span></div>
+          <div><span class="label">Base rate Brier score</span><span class="value">0.2483</span></div>
           <div><span class="label">Verdict</span><span class="value loss">NO SKILL</span></div>
         </div>
         <p class="neutral">(early read, 100+ needed for full confidence)</p>
@@ -675,7 +655,7 @@ new Chart(ctx, {
     datasets: [
       {
         label: 'Cumulative P&L ($)',
-        data: [-13.04, -23.46, -32.42, -54.05, -59.01, -85.66, -81.54, -102.3, -107.33, -92.14, -84.3, -117.66, -122.33, -148.31, -145.91, -159.12, -165.15, -182.77, -181.4, -173.9, -182.95, -162.2, -152.01, -161.06, -175.37, -185.0, -183.86, -174.07, -164.4, -126.38, -128.39, -119.71, -132.0, -132.24, -144.49, -147.78, -151.71, -148.99, -155.78, -162.85, -157.39, -174.49, -181.53, -189.52, -199.61],
+        data: [-13.04, -23.46, -32.42, -54.05, -59.01, -85.66, -81.54, -102.3, -107.33, -92.14, -84.3, -117.66, -122.33, -148.31, -145.91, -159.12, -165.15, -182.77, -181.4, -173.9, -182.95, -162.2, -152.01, -161.06, -175.37, -185.0, -183.86, -174.07, -164.4, -126.38, -128.39, -119.71, -132.0, -132.24, -144.49, -147.78, -151.71, -148.99, -155.78, -162.85, -157.39, -174.49, -181.53, -189.52, -208.86],
         borderColor: '#E8A33D',
         backgroundColor: 'rgba(232, 163, 61, 0.12)',
         borderWidth: 2,
