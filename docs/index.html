@@ -144,9 +144,9 @@
 
   <div class="conditions">
     <div><span class="label">Mode</span><span class="value">PAPER</span></div>
-    <div><span class="label">Deployed</span><span class="value">$4.83 / $50.00</span></div>
-    <div><span class="label">Open positions</span><span class="value">1</span></div>
-    <div><span class="label">Last updated</span><span class="value">2026-12-05 23:58 UTC</span></div>
+    <div><span class="label">Deployed</span><span class="value">$19.27 / $50.00</span></div>
+    <div><span class="label">Open positions</span><span class="value">4</span></div>
+    <div><span class="label">Last updated</span><span class="value">2026-12-06 07:15 UTC</span></div>
   </div>
 
   <section>
@@ -198,11 +198,41 @@
   </section>
 
   <section>
-    <h2>Open positions (1)</h2>
+    <h2>Open positions (4)</h2>
     <p class="neutral" style="margin: 4px 0 12px">Market day = the date the contract is about. Opened/settled times are UTC.</p>
     <table>
       <tr><th>City</th><th>Market day</th><th>Contract</th><th>Side</th><th>Position</th><th>Model</th><th>Opened</th><th>Status</th></tr>
       
+    <tr>
+      <td>Miami</td>
+      <td>Dec 6</td>
+      <td>high 85-86°F</td>
+      <td>NO</td>
+      <td>18x @ 27&cent;</td>
+      <td>58%</td>
+      <td class="neutral">Dec 6, 07:15 UTC</td>
+      <td class="neutral">open</td>
+    </tr>
+    <tr>
+      <td>New York</td>
+      <td>Dec 6</td>
+      <td>high < 54°F</td>
+      <td>NO</td>
+      <td>10x @ 49&cent;</td>
+      <td>7%</td>
+      <td class="neutral">Dec 6, 07:15 UTC</td>
+      <td class="neutral">open</td>
+    </tr>
+    <tr>
+      <td>Chicago</td>
+      <td>Dec 6</td>
+      <td>high 52-53°F</td>
+      <td>NO</td>
+      <td>13x @ 36&cent;</td>
+      <td>39%</td>
+      <td class="neutral">Dec 6, 07:15 UTC</td>
+      <td class="neutral">open</td>
+    </tr>
     <tr>
       <td>New York</td>
       <td>Dec 5</td>
@@ -611,11 +641,11 @@ const ctx = document.getElementById('pnlChart').getContext('2d');
 new Chart(ctx, {
   type: 'line',
   data: {
-    labels: ["10-22", "10-23", "10-24", "10-25", "10-26", "10-27", "10-28", "10-29", "10-30", "10-31", "11-01", "11-02", "11-03", "11-04", "11-05", "11-06", "11-07", "11-08", "11-09", "11-10", "11-11", "11-12", "11-13", "11-14", "11-15", "11-16", "11-17", "11-18", "11-19", "11-20", "11-21", "11-22", "11-23", "11-24", "11-25", "11-26", "11-27", "11-28", "11-29", "11-30", "12-01", "12-02", "12-03", "12-04", "12-05"],
+    labels: ["10-23", "10-24", "10-25", "10-26", "10-27", "10-28", "10-29", "10-30", "10-31", "11-01", "11-02", "11-03", "11-04", "11-05", "11-06", "11-07", "11-08", "11-09", "11-10", "11-11", "11-12", "11-13", "11-14", "11-15", "11-16", "11-17", "11-18", "11-19", "11-20", "11-21", "11-22", "11-23", "11-24", "11-25", "11-26", "11-27", "11-28", "11-29", "11-30", "12-01", "12-02", "12-03", "12-04", "12-05", "12-06"],
     datasets: [
       {
         label: 'Cumulative P&L ($)',
-        data: [4.12, -16.64, -21.67, -6.48, 1.36, -32.0, -36.67, -62.65, -60.25, -73.46, -79.49, -97.11, -95.74, -88.24, -97.29, -76.54, -66.35, -75.4, -89.71, -99.34, -98.2, -88.41, -78.74, -40.72, -42.73, -34.05, -46.34, -46.58, -58.83, -62.12, -66.05, -63.33, -70.12, -77.19, -71.73, -88.83, -95.87, -103.86, -123.2, -132.98, -121.1, -129.64, -115.47, -120.35, -135.07],
+        data: [-20.76, -25.79, -10.6, -2.76, -36.12, -40.79, -66.77, -64.37, -77.58, -83.61, -101.23, -99.86, -92.36, -101.41, -80.66, -70.47, -79.52, -93.83, -103.46, -102.32, -92.53, -82.86, -44.84, -46.85, -38.17, -50.46, -50.7, -62.95, -66.24, -70.17, -67.45, -74.24, -81.31, -75.85, -92.95, -99.99, -107.98, -127.32, -137.1, -125.22, -133.76, -119.59, -124.47, -139.19, -139.19],
         borderColor: '#E8A33D',
         backgroundColor: 'rgba(232, 163, 61, 0.12)',
         borderWidth: 2,
