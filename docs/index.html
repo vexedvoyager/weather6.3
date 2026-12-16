@@ -138,15 +138,15 @@
 
   <h1>Predict Weather Bot <span style="font-weight:400;opacity:.6">v6.3</span></h1>
   <div class="hero">
-    <div class="hero-number loss">$-515.82</div>
-    <div class="hero-label">Total settled P&amp;L, 456 trade(s) settled, 43% win rate</div>
+    <div class="hero-number loss">$-520.70</div>
+    <div class="hero-label">Total settled P&amp;L, 457 trade(s) settled, 43% win rate</div>
   </div>
 
   <div class="conditions">
     <div><span class="label">Mode</span><span class="value">PAPER</span></div>
-    <div><span class="label">Deployed</span><span class="value">$19.19 / $50.00</span></div>
-    <div><span class="label">Open positions</span><span class="value">4</span></div>
-    <div><span class="label">Last updated</span><span class="value">2026-12-15 08:24 UTC</span></div>
+    <div><span class="label">Deployed</span><span class="value">$28.96 / $50.00</span></div>
+    <div><span class="label">Open positions</span><span class="value">6</span></div>
+    <div><span class="label">Last updated</span><span class="value">2026-12-16 03:51 UTC</span></div>
   </div>
 
   <section>
@@ -175,10 +175,10 @@
         </tr>
         <tr>
           <td>Los Angeles</td>
-          <td>88</td>
+          <td>89</td>
           <td>38</td>
-          <td>50</td>
-          <td class="loss">$-129.15</td>
+          <td>51</td>
+          <td class="loss">$-134.03</td>
         </tr>
         <tr>
           <td>Miami</td>
@@ -198,11 +198,41 @@
   </section>
 
   <section>
-    <h2>Open positions (4)</h2>
+    <h2>Open positions (6)</h2>
     <p class="neutral" style="margin: 4px 0 12px">Market day = the date the contract is about. Opened/settled times are UTC.</p>
     <table>
       <tr><th>City</th><th>Market day</th><th>Contract</th><th>Side</th><th>Position</th><th>Model</th><th>Opened</th><th>Status</th></tr>
       
+    <tr>
+      <td>Miami</td>
+      <td>Dec 16</td>
+      <td>high 69-70°F</td>
+      <td>NO</td>
+      <td>9x @ 53&cent;</td>
+      <td>24%</td>
+      <td class="neutral">Dec 16, 03:51 UTC</td>
+      <td class="neutral">open</td>
+    </tr>
+    <tr>
+      <td>Miami</td>
+      <td>Dec 16</td>
+      <td>high 71-72°F</td>
+      <td>YES</td>
+      <td>13x @ 36&cent;</td>
+      <td>51%</td>
+      <td class="neutral">Dec 16, 03:51 UTC</td>
+      <td class="neutral">open</td>
+    </tr>
+    <tr>
+      <td>New York</td>
+      <td>Dec 16</td>
+      <td>high < 57°F <span class="flag">[!]</span></td>
+      <td>YES</td>
+      <td>20x @ 25&cent;</td>
+      <td>99.0%</td>
+      <td class="neutral">Dec 16, 03:51 UTC</td>
+      <td class="neutral">open</td>
+    </tr>
     <tr>
       <td>New York</td>
       <td>Dec 15</td>
@@ -233,16 +263,6 @@
       <td class="neutral">Dec 15, 08:24 UTC</td>
       <td class="neutral">open</td>
     </tr>
-    <tr>
-      <td>Los Angeles</td>
-      <td>Dec 14</td>
-      <td>high 72-73°F</td>
-      <td>NO</td>
-      <td>12x @ 39&cent;</td>
-      <td>45%</td>
-      <td class="neutral">Dec 14, 10:55 UTC</td>
-      <td class="neutral">open</td>
-    </tr>
     </table>
   </section>
 
@@ -251,6 +271,16 @@
     <table>
       <tr><th>City</th><th>Market day</th><th>Contract</th><th>Side</th><th>Position</th><th>Model</th><th>Opened</th><th>Outcome</th><th>Settled</th></tr>
       
+    <tr>
+      <td>Los Angeles</td>
+      <td>Dec 14</td>
+      <td>high 72-73°F</td>
+      <td>NO</td>
+      <td>12x @ 39&cent;</td>
+      <td>45%</td>
+      <td class="neutral">Dec 14, 10:55 UTC</td>
+      <td class="loss">YES &middot; $-4.88</td><td class="neutral">Dec 16, 03:51 UTC</td>
+    </tr>
     <tr>
       <td>Austin</td>
       <td>Dec 13</td>
@@ -491,16 +521,6 @@
       <td class="neutral">Dec 6, 16:28 UTC</td>
       <td class="gain">NO &middot; $+3.06</td><td class="neutral">Dec 8, 15:43 UTC</td>
     </tr>
-    <tr>
-      <td>New York</td>
-      <td>Dec 7</td>
-      <td>high 66-67°F</td>
-      <td>NO</td>
-      <td>10x @ 50&cent;</td>
-      <td>25%</td>
-      <td class="neutral">Dec 6, 16:28 UTC</td>
-      <td class="loss">YES &middot; $-5.18</td><td class="neutral">Dec 8, 15:43 UTC</td>
-    </tr>
     </table>
   </section>
 
@@ -622,10 +642,10 @@
     <h2>Model self-audit (Brier score)</h2>
     
         <div class="brier-grid">
-          <div><span class="label">Trades audited</span><span class="value">125</span></div>
-          <div><span class="label">Model Brier score</span><span class="value">0.3000</span></div>
-          <div><span class="label">Market price Brier</span><span class="value">0.2080</span></div>
-          <div><span class="label">Base rate Brier score</span><span class="value">0.2492</span></div>
+          <div><span class="label">Trades audited</span><span class="value">126</span></div>
+          <div><span class="label">Model Brier score</span><span class="value">0.3001</span></div>
+          <div><span class="label">Market price Brier</span><span class="value">0.2075</span></div>
+          <div><span class="label">Base rate Brier score</span><span class="value">0.2490</span></div>
           <div><span class="label">Verdict</span><span class="value loss">NO SKILL</span></div>
         </div>
         <p class="neutral"></p>
@@ -641,11 +661,11 @@ const ctx = document.getElementById('pnlChart').getContext('2d');
 new Chart(ctx, {
   type: 'line',
   data: {
-    labels: ["11-01", "11-02", "11-03", "11-04", "11-05", "11-06", "11-07", "11-08", "11-09", "11-10", "11-11", "11-12", "11-13", "11-14", "11-15", "11-16", "11-17", "11-18", "11-19", "11-20", "11-21", "11-22", "11-23", "11-24", "11-25", "11-26", "11-27", "11-28", "11-29", "11-30", "12-01", "12-02", "12-03", "12-04", "12-05", "12-06", "12-07", "12-08", "12-09", "12-10", "12-11", "12-12", "12-13", "12-14", "12-15"],
+    labels: ["11-02", "11-03", "11-04", "11-05", "11-06", "11-07", "11-08", "11-09", "11-10", "11-11", "11-12", "11-13", "11-14", "11-15", "11-16", "11-17", "11-18", "11-19", "11-20", "11-21", "11-22", "11-23", "11-24", "11-25", "11-26", "11-27", "11-28", "11-29", "11-30", "12-01", "12-02", "12-03", "12-04", "12-05", "12-06", "12-07", "12-08", "12-09", "12-10", "12-11", "12-12", "12-13", "12-14", "12-15", "12-16"],
     datasets: [
       {
         label: 'Cumulative P&L ($)',
-        data: [-6.03, -23.65, -22.28, -14.78, -23.83, -3.08, 7.11, -1.94, -16.25, -25.88, -24.74, -14.95, -5.28, 32.74, 30.73, 39.41, 27.12, 26.88, 14.63, 11.34, 7.41, 10.13, 3.34, -3.73, 1.73, -15.37, -22.41, -30.4, -49.74, -59.52, -47.64, -56.18, -42.01, -46.89, -61.61, -59.55, -56.63, -38.97, -42.35, -47.53, -47.53, -55.17, -70.13, -70.13, -65.38],
+        data: [-17.62, -16.25, -8.75, -17.8, 2.95, 13.14, 4.09, -10.22, -19.85, -18.71, -8.92, 0.75, 38.77, 36.76, 45.44, 33.15, 32.91, 20.66, 17.37, 13.44, 16.16, 9.37, 2.3, 7.76, -9.34, -16.38, -24.37, -43.71, -53.49, -41.61, -50.15, -35.98, -40.86, -55.58, -53.52, -50.6, -32.94, -36.32, -41.5, -41.5, -49.14, -64.1, -64.1, -59.35, -64.23],
         borderColor: '#E8A33D',
         backgroundColor: 'rgba(232, 163, 61, 0.12)',
         borderWidth: 2,
