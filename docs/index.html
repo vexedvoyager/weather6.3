@@ -138,15 +138,15 @@
 
   <h1>Predict Weather Bot <span style="font-weight:400;opacity:.6">v6.3</span></h1>
   <div class="hero">
-    <div class="hero-number loss">$-543.55</div>
-    <div class="hero-label">Total settled P&amp;L, 510 trade(s) settled, 43% win rate</div>
+    <div class="hero-number loss">$-548.65</div>
+    <div class="hero-label">Total settled P&amp;L, 511 trade(s) settled, 42% win rate</div>
   </div>
 
   <div class="conditions">
     <div><span class="label">Mode</span><span class="value">PAPER</span></div>
-    <div><span class="label">Deployed</span><span class="value">$28.46 / $50.00</span></div>
-    <div><span class="label">Open positions</span><span class="value">6</span></div>
-    <div><span class="label">Last updated</span><span class="value">2026-12-27 14:51 UTC</span></div>
+    <div><span class="label">Deployed</span><span class="value">$23.50 / $50.00</span></div>
+    <div><span class="label">Open positions</span><span class="value">5</span></div>
+    <div><span class="label">Last updated</span><span class="value">2026-12-27 19:20 UTC</span></div>
   </div>
 
   <section>
@@ -175,10 +175,10 @@
         </tr>
         <tr>
           <td>Los Angeles</td>
-          <td>98</td>
+          <td>99</td>
           <td>40</td>
-          <td>58</td>
-          <td class="loss">$-140.60</td>
+          <td>59</td>
+          <td class="loss">$-145.70</td>
         </tr>
         <tr>
           <td>Miami</td>
@@ -198,7 +198,7 @@
   </section>
 
   <section>
-    <h2>Open positions (6)</h2>
+    <h2>Open positions (5)</h2>
     <p class="neutral" style="margin: 4px 0 12px">Market day = the date the contract is about. Opened/settled times are UTC.</p>
     <table>
       <tr><th>City</th><th>Market day</th><th>Contract</th><th>Side</th><th>Position</th><th>Model</th><th>Opened</th><th>Status</th></tr>
@@ -253,16 +253,6 @@
       <td class="neutral">Dec 26, 18:16 UTC</td>
       <td class="neutral">open</td>
     </tr>
-    <tr>
-      <td>Los Angeles</td>
-      <td>Dec 26</td>
-      <td>high 71-72°F</td>
-      <td>NO</td>
-      <td>8x @ 62&cent;</td>
-      <td>16%</td>
-      <td class="neutral">Dec 25, 20:14 UTC</td>
-      <td class="neutral">open</td>
-    </tr>
     </table>
   </section>
 
@@ -271,6 +261,16 @@
     <table>
       <tr><th>City</th><th>Market day</th><th>Contract</th><th>Side</th><th>Position</th><th>Model</th><th>Opened</th><th>Outcome</th><th>Settled</th></tr>
       
+    <tr>
+      <td>Los Angeles</td>
+      <td>Dec 26</td>
+      <td>high 71-72°F</td>
+      <td>NO</td>
+      <td>8x @ 62&cent;</td>
+      <td>16%</td>
+      <td class="neutral">Dec 25, 20:14 UTC</td>
+      <td class="loss">YES &middot; $-5.10</td><td class="neutral">Dec 27, 19:20 UTC</td>
+    </tr>
     <tr>
       <td>Austin</td>
       <td>Dec 26</td>
@@ -511,16 +511,6 @@
       <td class="neutral">Dec 20, 23:28 UTC</td>
       <td class="gain">NO &middot; $+5.12<br><span class="neutral" style="font-size:0.75rem">actual: high ≥ 71°F</span></td><td class="neutral">Dec 22, 15:49 UTC</td>
     </tr>
-    <tr>
-      <td>Miami</td>
-      <td>Dec 21</td>
-      <td>high 74-75°F</td>
-      <td>YES</td>
-      <td>35x @ 14&cent;</td>
-      <td>32%</td>
-      <td class="neutral">Dec 20, 23:28 UTC</td>
-      <td class="loss">NO &middot; $-5.20</td><td class="neutral">Dec 22, 15:49 UTC</td>
-    </tr>
     </table>
   </section>
 
@@ -642,10 +632,10 @@
     <h2>Model self-audit (Brier score)</h2>
     
         <div class="brier-grid">
-          <div><span class="label">Trades audited</span><span class="value">179</span></div>
-          <div><span class="label">Model Brier score</span><span class="value">0.3055</span></div>
-          <div><span class="label">Market price Brier</span><span class="value">0.2092</span></div>
-          <div><span class="label">Base rate Brier score</span><span class="value">0.2477</span></div>
+          <div><span class="label">Trades audited</span><span class="value">180</span></div>
+          <div><span class="label">Model Brier score</span><span class="value">0.3078</span></div>
+          <div><span class="label">Market price Brier</span><span class="value">0.2102</span></div>
+          <div><span class="label">Base rate Brier score</span><span class="value">0.2475</span></div>
           <div><span class="label">Verdict</span><span class="value loss">NO SKILL</span></div>
         </div>
         <p class="neutral"></p>
@@ -665,7 +655,7 @@ new Chart(ctx, {
     datasets: [
       {
         label: 'Cumulative P&L ($)',
-        data: [9.67, 47.69, 45.68, 54.36, 42.07, 41.83, 29.58, 26.29, 22.36, 25.08, 18.29, 11.22, 16.68, -0.42, -7.46, -15.45, -34.79, -44.57, -32.69, -41.23, -27.06, -31.94, -46.66, -44.6, -41.68, -24.02, -27.4, -32.58, -32.58, -40.22, -55.18, -55.18, -50.43, -42.57, -53.88, -72.18, -60.46, -68.42, -85.83, -72.41, -78.7, -94.53, -58.18, -64.73, -78.16],
+        data: [9.67, 47.69, 45.68, 54.36, 42.07, 41.83, 29.58, 26.29, 22.36, 25.08, 18.29, 11.22, 16.68, -0.42, -7.46, -15.45, -34.79, -44.57, -32.69, -41.23, -27.06, -31.94, -46.66, -44.6, -41.68, -24.02, -27.4, -32.58, -32.58, -40.22, -55.18, -55.18, -50.43, -42.57, -53.88, -72.18, -60.46, -68.42, -85.83, -72.41, -78.7, -94.53, -58.18, -64.73, -83.26],
         borderColor: '#E8A33D',
         backgroundColor: 'rgba(232, 163, 61, 0.12)',
         borderWidth: 2,
