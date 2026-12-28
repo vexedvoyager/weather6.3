@@ -1,0 +1,47 @@
+=== Predict Weather Bot v6.3 — 2026-12-28 ===
+Mode: PAPER
+
+Yesterday: $-18.53 (1W / 4L)  |  Deployed: $33.70/$50  |  Open: 7
+
+New trades, last 24h (7):
+  Chicago: NO on high 43-44°F @ 66c (4% conf) [KXHIGHCHI-26DEC28-B43.5]
+  Miami: NO on high 71-72°F @ 52c (22% conf) [KXHIGHMIA-26DEC28-B71.5]
+  Austin: NO on high 66-67°F @ 38c (14% conf) [KXHIGHAUS-26DEC28-B66.5]
+  Austin: NO on high 68-69°F @ 83c (2% conf) [KXHIGHAUS-26DEC28-B68.5]
+  New York: NO on high < 46°F @ 62c (18% conf) [KXHIGHNY-26DEC29-T46]
+  Miami: NO on high 66-67°F @ 70c (17% conf) [KXHIGHMIA-26DEC29-B66.5]
+  Los Angeles: YES on high 64-65°F @ 42c (58% conf) [KXHIGHLAX-26DEC29-B64.5]
+
+Settled, last 24h (5):
+  Chicago: NO on high 44-45°F — LOST -5.02 [KXHIGHCHI-26DEC27-B44.5]
+  New York: NO on high 48-49°F — WON +3.22 [KXHIGHNY-26DEC27-B48.5]
+  New York: YES on high 46-47°F — WON +6.19 [KXHIGHNY-26DEC27-B46.5]
+  Miami: NO on high 80-81°F — WON +3.38 [KXHIGHMIA-26DEC27-B80.5]
+  Los Angeles: NO on high 71-72°F — LOST -5.08 [KXHIGHLAX-26DEC27-B71.5]
+
+Net P&L, last 24h: $+2.69
+
+Model self-audit (v6.3, 185 trades, lower is better): model 0.3057 | market price 0.2112 | base rate 0.2479 — NO SKILL ⚠, WORSE than the market
+  By version (model/market): v4* 0.501/0.174 (n=97)  v5* 0.457/0.108 (n=132)  v6.0* 0.602/0.010 (n=3)  v6.1.1 0.218/0.161 (n=36)  v6.2* 0.386/0.245 (n=63)  v6.3 0.306/0.211 (n=185)
+  * used the wrong NBM column (overnight low); not a test of NBM
+
+Model vs market, ALL markets observed (unbiased; lower is better):
+  Atlanta (shadow): n=324  model 0.139 (unclamped 0.139)  market 0.083  -> market closer
+  Austin: n=318  model 0.129 (unclamped 0.129)  market 0.093  -> market closer
+  Boston (shadow): n=324  model 0.158 (unclamped 0.159)  market 0.097  -> market closer
+  Chicago: n=318  model 0.128 (unclamped 0.127)  market 0.093  -> market closer
+  Dallas (shadow): n=324  model 0.129 (unclamped 0.129)  market 0.087  -> market closer
+  Denver (shadow): n=324  model 0.130 (unclamped 0.129)  market 0.108  -> market closer
+  Houston (shadow): n=324  model 0.128 (unclamped 0.128)  market 0.087  -> market closer
+  Los Angeles: n=318  model 0.108 (unclamped 0.108)  market 0.098  -> market closer
+  Miami: n=324  model 0.111 (unclamped 0.111)  market 0.094  -> market closer
+  Minneapolis (shadow): n=324  model 0.127 (unclamped 0.127)  market 0.089  -> market closer
+  New York: n=324  model 0.122 (unclamped 0.122)  market 0.078  -> market closer
+  Phoenix (shadow): n=324  model 0.120 (unclamped 0.120)  market 0.093  -> market closer
+  Seattle (shadow) (EXCLUDED from ALL: forecasts known to be off): n=324  model 0.141 (unclamped 0.144)  market 0.107  -> market closer
+  ALL: n=3870  model 0.127 (unclamped 0.127)  market 0.092
+  STOPPING RULE: CHECKPOINT REACHED (645 city-days). Model is STILL BEHIND the market by 0.036. Per the plan: stop building on the day-ahead approach.
+
+14-day P&L: ▃▄▁▁▄▂▁▅▂▁█▂▁▃  (range $-19 to $+36, cumulative $-25.39)
+
+Simulated — no real money at risk. Consider live mode once these numbers look sane for a couple of weeks.
